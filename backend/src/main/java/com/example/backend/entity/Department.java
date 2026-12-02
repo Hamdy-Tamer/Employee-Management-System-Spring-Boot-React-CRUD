@@ -1,0 +1,14 @@
+package com.example.backend.entity;
+
+public enum Department {
+    IT_SOFTWARE_DEVELOPMENT,
+    HUMAN_RESOURCES,
+    FINANCE_ACCOUNTING,
+    SALES,
+    MARKETING,
+    CUSTOMER_SUPPORT,
+    OPERATIONS,
+    ADMINISTRATION,
+    LEGAL,
+    RESEARCH_AND_DEVELOPMENT
+}
